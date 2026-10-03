@@ -17,6 +17,8 @@ SPICE (Sequence-Protein Interaction under Conditional Environments) is a toolcha
 
 ## Projects
 
+We provided an easy-to-use GUI for scientists. You can find it in `SPICE_GUI`. It's lightweight and fast, so just use your imagination to explore new things☺️.
+
 If you want to learn how the SPICE model is trained, you can find notebooks under `model`. For reviewers, you can run it on Colab or Kaggle to check the data in the paper.
 
 If you want to use a specific engine to check your protein without a GUI, or use it in your Python script, you can find code under `spice_engine`, and you can get compiled Python wheels from GitHub Actions.
