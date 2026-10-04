@@ -4,7 +4,7 @@
 
 
 
-Author: [Homepage](https://134256.xyz) | [![bluesky](https://img.shields.io/badge/bluesky-byronconrad.bsky.social-blue)](https://bsky.app/profile/byronconrad.bsky.social)
+Author: [Homepage](https://byron.spicebio.top) | [![X](https://img.shields.io/badge/X-@ByronConrad123)](https://x.com/ByronConrad123)
 
 SPICE (Sequence-Protein Interaction under Conditional Environments) is a toolchain that design proteins in a specific environment.
 
